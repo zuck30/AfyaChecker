@@ -10,8 +10,8 @@ AfyaChecker is a web application that allows users to prompt their health sympto
 
 
 <br>
-<a href="https://github.com/zuck30"> <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGpzbGM1ZXh4Y2VteWYza3NhbXoxamF0eWRnNnM4bHR0b3hiOWZmdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hSLA7QcIpsWcGeGqRi/giphy.gif" width="40%" align="right" style="border-radius:10px; animation: float 6s ease-in-out infinite;" alt="Coding GIF">
-  </a>
+<!-- <a href="https://github.com/zuck30"> <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGpzbGM1ZXh4Y2VteWYza3NhbXoxamF0eWRnNnM4bHR0b3hiOWZmdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hSLA7QcIpsWcGeGqRi/giphy.gif" width="40%" align="right" style="border-radius:10px; animation: float 6s ease-in-out infinite;" alt="Coding GIF">
+  </a> -->
 
 
 <h2 id=lang>Tech Stack</h2>
