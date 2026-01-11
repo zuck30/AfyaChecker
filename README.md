@@ -78,6 +78,16 @@ AfyaChecker is a web application that allows users to prompt their health sympto
     npm start
     ```
 
+
+ ### Afyachecker overview
+<h2>The App page</h2>
+
+![Screenshot](./screenshots/shot1.png)
+
+<h2>User's getting a request.</h2>
+
+![Screenshot](./screenshots/shot2.png)
+
 ## Usage
 
 1.  Open your web browser and navigate to `http://localhost:3000`.
